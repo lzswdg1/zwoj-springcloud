@@ -1,0 +1,2254 @@
+2025-12-04 18:04:25,907 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 18:04:25,909 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 18:04:25,909 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:04:25,930 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:04:25,932 INFO DISTRO:|0|0|0|
+
+2025-12-04 18:05:25,936 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:05:25,937 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:05:25,937 INFO DISTRO:|0|0|0|
+
+2025-12-04 18:06:25,941 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:06:25,943 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:06:25,943 INFO DISTRO:|0|0|0|
+
+2025-12-04 18:07:25,946 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:07:25,947 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:07:25,947 INFO DISTRO:|0|0|0|
+
+2025-12-04 18:08:25,951 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:08:25,952 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:08:25,953 INFO DISTRO:|0|0|0|
+
+2025-12-04 18:09:25,954 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:09:25,956 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:09:25,957 INFO DISTRO:|0|0|0|
+
+2025-12-04 18:10:25,959 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:10:25,961 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:10:25,962 INFO DISTRO:|0|0|0|
+
+2025-12-04 18:11:25,935 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:11:25,937 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:11:25,937 INFO DISTRO:|0|0|0|
+
+2025-12-04 18:12:25,923 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:12:25,924 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:12:25,925 INFO DISTRO:|0|0|0|
+
+2025-12-04 18:13:25,926 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:13:25,929 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:13:25,930 INFO DISTRO:|0|0|0|
+
+2025-12-04 18:14:25,931 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 18:14:25,932 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 18:14:25,933 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:14:25,933 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:14:25,933 INFO DISTRO:|0|0|0|
+
+2025-12-04 18:15:25,936 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:15:25,937 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:15:25,938 INFO DISTRO:|0|0|0|
+
+2025-12-04 18:16:25,939 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:16:25,949 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:16:25,950 INFO DISTRO:|0|0|0|
+
+2025-12-04 18:23:06,047 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 18:23:06,950 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 18:23:06,965 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:06:50,343 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 19:06:50,345 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 19:06:50,346 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 19:06:50,358 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:06:50,363 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:07:50,365 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 19:07:50,366 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:07:50,366 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:08:50,368 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 19:08:50,370 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:08:50,371 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:09:50,372 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 19:09:50,374 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:09:50,374 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:10:50,378 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 19:10:50,380 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:10:50,381 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:11:50,381 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 19:11:50,384 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:11:50,385 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:12:50,385 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 19:12:50,387 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:12:50,387 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:13:50,389 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 19:13:50,391 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:13:50,391 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:14:50,391 INFO PERFORMANCE:|0|0|0|-1|-1|0|0
+
+2025-12-04 19:14:50,395 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:14:50,395 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:15:50,380 INFO PERFORMANCE:|1|1|0|-1|-1|0|0
+
+2025-12-04 19:15:50,383 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:15:50,383 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:16:50,383 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 19:16:50,385 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 19:16:50,386 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:16:50,387 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:16:50,387 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:17:51,100 INFO PERFORMANCE:|4|3|0|-1|-1|0|0
+
+2025-12-04 19:17:51,469 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:17:51,474 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:18:51,496 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:18:51,498 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:18:51,499 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:19:51,501 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:19:51,515 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:19:51,516 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:20:51,527 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:20:51,531 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:20:51,532 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:21:51,533 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:21:51,537 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:21:51,537 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:22:51,540 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:22:51,544 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:22:51,546 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:23:51,553 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:23:51,556 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:23:51,556 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:24:51,559 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:24:51,561 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:24:51,562 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:25:51,563 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:25:51,567 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:25:51,567 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:26:51,571 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 19:26:51,572 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 19:26:51,572 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:26:51,574 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:26:51,575 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:27:51,580 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:27:51,584 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:27:51,586 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:28:51,587 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:28:51,588 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:28:51,589 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:29:51,590 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:29:51,593 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:29:51,593 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:30:51,598 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:30:51,602 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:30:51,602 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:31:51,607 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:31:51,612 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:31:51,612 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:32:51,615 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:32:51,617 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:32:51,618 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:33:51,622 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:33:51,625 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:33:51,626 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:34:51,629 INFO PERFORMANCE:|4|4|0|-1|-1|0|0
+
+2025-12-04 19:34:51,632 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:34:51,632 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:35:51,638 INFO PERFORMANCE:|4|0|0|-1|-1|0|0
+
+2025-12-04 19:35:51,640 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:35:51,640 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:36:51,646 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 19:36:51,649 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 19:36:51,649 INFO PERFORMANCE:|4|4|1|768|768|1|0
+
+2025-12-04 19:36:51,650 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:36:51,651 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:37:51,654 INFO PERFORMANCE:|4|4|2|592|592|2|0
+
+2025-12-04 19:37:51,656 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:37:51,657 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:38:51,662 INFO PERFORMANCE:|4|4|2|-1|-1|2|0
+
+2025-12-04 19:38:51,668 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:38:51,669 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:39:51,670 INFO PERFORMANCE:|4|4|2|-1|-1|2|0
+
+2025-12-04 19:39:51,674 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:39:51,674 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:40:51,677 INFO PERFORMANCE:|4|4|2|-1|-1|2|0
+
+2025-12-04 19:40:51,680 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:40:51,680 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:41:51,685 INFO PERFORMANCE:|4|4|2|-1|-1|2|0
+
+2025-12-04 19:41:51,687 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:41:51,687 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:42:51,686 INFO PERFORMANCE:|4|0|0|601|599|4|0
+
+2025-12-04 19:42:51,693 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:42:51,710 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:43:51,722 INFO PERFORMANCE:|4|5|0|-1|-1|4|0
+
+2025-12-04 19:43:51,724 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:43:51,724 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:44:51,726 INFO PERFORMANCE:|4|7|0|-1|-1|4|0
+
+2025-12-04 19:44:51,729 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:44:51,730 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:45:51,735 INFO PERFORMANCE:|4|7|1|602|602|5|0
+
+2025-12-04 19:45:51,737 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:45:51,737 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:46:51,737 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 19:46:51,739 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 19:46:51,739 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:46:51,740 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:46:51,741 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:47:51,832 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:47:51,836 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:47:51,836 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:48:51,841 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:48:51,844 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:48:51,845 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:49:51,848 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:49:51,849 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:49:51,849 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:50:51,851 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:50:51,852 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:50:51,853 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:51:51,861 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:51:51,863 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:51:51,863 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:52:51,867 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:52:51,870 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:52:51,870 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:53:51,874 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:53:51,875 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:53:51,875 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:54:51,877 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:54:51,880 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:54:51,881 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:55:51,882 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:55:51,885 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:55:51,885 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:56:51,890 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 19:56:51,891 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 19:56:51,891 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:56:51,893 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:56:51,894 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:57:51,897 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:57:51,899 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:57:51,900 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:58:51,901 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:58:51,903 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:58:51,903 INFO DISTRO:|0|0|0|
+
+2025-12-04 19:59:51,908 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 19:59:51,908 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 19:59:51,909 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:00:51,914 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:00:51,916 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:00:51,917 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:01:51,922 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:01:51,924 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:01:51,924 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:02:51,928 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:02:51,930 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:02:51,931 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:03:51,966 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:03:51,967 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:03:51,967 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:04:51,974 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:04:51,977 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:04:51,978 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:05:51,983 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:05:51,986 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:05:51,986 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:06:51,990 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 20:06:51,991 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 20:06:51,992 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:06:51,994 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:06:51,995 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:07:51,997 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:07:51,999 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:07:52,000 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:08:52,003 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:08:52,004 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:08:52,005 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:09:52,012 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:09:52,013 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:09:52,013 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:10:52,020 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:10:52,022 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:10:52,023 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:11:52,025 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:11:52,026 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:11:52,027 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:12:52,033 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:12:52,035 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:12:52,035 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:13:52,040 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:13:52,042 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:13:52,042 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:14:52,047 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:14:52,052 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:14:52,053 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:15:52,058 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:15:52,059 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:15:52,059 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:16:52,058 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 20:16:52,061 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 20:16:52,062 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:16:52,062 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:16:52,062 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:17:52,070 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:17:52,072 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:17:52,072 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:18:52,079 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:18:52,080 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:18:52,080 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:19:52,040 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:19:52,041 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:19:52,041 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:20:52,043 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:20:52,044 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:20:52,045 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:21:52,047 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:21:52,049 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:21:52,049 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:22:52,054 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:22:52,056 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:22:52,056 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:23:52,061 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:23:52,063 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:23:52,063 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:24:52,065 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:24:52,067 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:24:52,067 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:25:52,073 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:25:52,076 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:25:52,080 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:26:52,081 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 20:26:52,084 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 20:26:52,085 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:26:52,088 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:26:52,089 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:27:52,094 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:27:52,098 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:27:52,099 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:28:52,100 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:28:52,102 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:28:52,104 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:29:52,110 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:29:52,113 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:29:52,114 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:30:52,117 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:30:52,118 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:30:52,118 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:31:52,122 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:31:52,127 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:31:52,127 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:32:52,129 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:32:52,131 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:32:52,131 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:33:52,134 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:33:52,135 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:33:52,136 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:34:52,138 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:34:52,140 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:34:52,141 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:35:52,170 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:35:52,172 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:35:52,172 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:36:52,176 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 20:36:52,179 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 20:36:52,179 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:36:52,181 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:36:52,181 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:37:52,183 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:37:52,185 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:37:52,186 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:38:52,190 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:38:52,201 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:38:52,202 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:39:52,204 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:39:52,206 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:39:52,206 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:40:52,210 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:40:52,212 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:40:52,212 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:41:52,213 INFO PERFORMANCE:|4|7|1|-1|-1|5|0
+
+2025-12-04 20:41:52,214 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:41:52,214 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:42:52,220 INFO PERFORMANCE:|4|7|2|614|614|6|0
+
+2025-12-04 20:42:52,223 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:42:52,224 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:43:52,227 INFO PERFORMANCE:|4|7|2|-1|-1|6|0
+
+2025-12-04 20:43:52,230 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:43:52,230 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:44:52,234 INFO PERFORMANCE:|4|7|3|605|605|7|0
+
+2025-12-04 20:44:52,235 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:44:52,236 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:45:52,237 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:45:52,239 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:45:52,240 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:46:52,241 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 20:46:52,242 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 20:46:52,242 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:46:52,242 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:46:52,243 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:47:52,244 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:47:52,247 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:47:52,248 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:48:52,249 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:48:52,250 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:48:52,250 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:49:52,252 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:49:52,252 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:49:52,252 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:50:52,254 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:50:52,255 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:50:52,255 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:51:52,257 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:51:52,258 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:51:52,259 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:52:52,261 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:52:52,265 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:52:52,266 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:53:52,268 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:53:52,269 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:53:52,269 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:54:52,270 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:54:52,271 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:54:52,272 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:55:52,273 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:55:52,275 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:55:52,275 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:56:52,277 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 20:56:52,278 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 20:56:52,279 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:56:52,280 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:56:52,281 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:57:52,283 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:57:52,285 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:57:52,285 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:58:52,287 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:58:52,289 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:58:52,289 INFO DISTRO:|0|0|0|
+
+2025-12-04 20:59:52,292 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 20:59:52,294 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 20:59:52,295 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:00:52,298 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:00:52,299 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:00:52,299 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:01:52,303 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:01:52,305 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:01:52,305 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:02:52,307 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:02:52,309 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:02:52,309 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:03:52,311 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:03:52,322 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:03:52,322 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:04:52,325 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:04:52,327 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:04:52,327 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:05:52,330 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:05:52,337 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:05:52,337 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:06:52,340 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 21:06:52,342 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 21:06:52,342 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:06:52,344 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:06:52,344 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:07:52,346 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:07:52,348 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:07:52,349 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:08:52,347 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:08:52,351 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:08:52,352 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:09:52,360 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:09:52,362 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:09:52,362 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:10:52,365 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:10:52,369 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:10:52,370 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:11:52,373 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:11:52,375 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:11:52,376 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:12:52,378 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:12:52,379 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:12:52,379 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:13:52,380 INFO PERFORMANCE:|4|7|3|-1|-1|7|0
+
+2025-12-04 21:13:52,381 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:13:52,381 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:14:52,390 INFO PERFORMANCE:|4|3|3|772|687|10|0
+
+2025-12-04 21:14:52,394 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:14:52,396 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:15:52,401 INFO PERFORMANCE:|4|3|3|-1|-1|10|0
+
+2025-12-04 21:15:52,403 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:15:52,404 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:16:52,405 INFO PERFORMANCE:|serviceCount|ipCount|subscribeCount|maxPushCost|avgPushCost|totalPushCount|failPushCount
+
+2025-12-04 21:16:52,407 INFO DISTRO:|V1SyncDone|V1SyncFail|V2SyncDone|V2SyncFail|V2VerifyFail|
+
+2025-12-04 21:16:52,408 INFO PERFORMANCE:|3|3|3|-1|-1|10|0
+
+2025-12-04 21:16:52,408 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:16:52,409 INFO DISTRO:|0|0|0|
+
+2025-12-04 21:17:52,411 INFO PERFORMANCE:|3|3|3|-1|-1|10|0
+
+2025-12-04 21:17:52,412 INFO Task worker status: 
+naming_0%8, pending tasks: 0
+naming_1%8, pending tasks: 0
+naming_2%8, pending tasks: 0
+naming_3%8, pending tasks: 0
+naming_4%8, pending tasks: 0
+naming_5%8, pending tasks: 0
+naming_6%8, pending tasks: 0
+naming_7%8, pending tasks: 0
+
+
+2025-12-04 21:17:52,412 INFO DISTRO:|0|0|0|
+

@@ -1,0 +1,156 @@
+version: '3.8'
+
+services:
+  # ==========================================
+  # 基础中间件 (Infrastructure)
+  # ==========================================
+
+  # 1. Redis 缓存
+  zwoj-redis:
+    image: redis:7.0
+    container_name: zwoj-redis
+    ports:
+      - "6379:6379"
+    command: redis-server --appendonly yes --requirepass root
+    volumes:
+      - ./docker-data/redis:/data
+    networks:
+      - mynetwork
+    restart: always
+
+  # 2. RabbitMQ 消息队列
+  zwoj-rabbitmq:
+    image: rabbitmq:3.12.6-management
+    container_name: zwoj-rabbitmq
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    volumes:
+      - ./docker-data/rabbitmq:/var/lib/rabbitmq
+    networks:
+      - mynetwork
+    restart: always
+
+  # 3. Nacos 注册中心 (关键修改部分)
+  zwoj-nacos:
+    # 👇 修改 1: 使用你截图里的 slim 版本
+    image: nacos/nacos-server:v2.2.0-slim
+    container_name: zwoj-nacos
+    # 👇 修改 2: 必须加上这行，解决 Mac M1/M2 报错 "no matching manifest"
+    platform: linux/amd64
+    environment:
+      - MODE=standalone
+      - NACOS_AUTH_ENABLE=false
+    ports:
+      - "8848:8848"
+      - "9848:9848" # gRPC 端口
+      - "9849:9849"
+    volumes:
+      - ./docker-data/nacos/logs:/home/nacos/logs
+      - ./docker-data/nacos/data:/home/nacos/data
+    networks:
+      - mynetwork
+    restart: always
+
+  # ==========================================
+  # Java 业务服务 (Applications)
+  # ==========================================
+
+  # 网关服务
+  zwoj-backend-gateway:
+    container_name: zwoj-backend-gateway
+    build:
+      context: ./zwoj-backend-gateway
+      dockerfile: Dockerfile
+    ports:
+      - "8101:8101"
+    environment:
+      - TZ=Asia/Shanghai
+      - SPRING_CLOUD_NACOS_DISCOVERY_SERVER_ADDR=zwoj-nacos:8848
+      - SPRING_CLOUD_NACOS_CONFIG_SERVER_ADDR=zwoj-nacos:8848
+      - SPRING_REDIS_HOST=zwoj-redis
+      - SPRING_REDIS_PASSWORD=root
+    networks:
+      - mynetwork
+    depends_on:
+      - zwoj-nacos
+      - zwoj-redis
+
+  # 用户服务 (直连宿主机 MySQL)
+  zwoj-backend-user-service:
+    container_name: zwoj-backend-user-service
+    build:
+      context: ./zwoj-backend-user-service
+      dockerfile: Dockerfile
+    ports:
+      - "8102:8102"
+    environment:
+      - TZ=Asia/Shanghai
+      - SPRING_CLOUD_NACOS_DISCOVERY_SERVER_ADDR=zwoj-nacos:8848
+      - SPRING_CLOUD_NACOS_CONFIG_SERVER_ADDR=zwoj-nacos:8848
+      - SPRING_REDIS_HOST=zwoj-redis
+      - SPRING_REDIS_PASSWORD=root
+      - SPRING_DATASOURCE_PASSWORD=123456
+      - SPRING_DATASOURCE_URL=jdbc:mysql://host.docker.internal:3306/zwoj?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai
+    networks:
+      - mynetwork
+    depends_on:
+      - zwoj-backend-gateway
+      - zwoj-nacos
+      - zwoj-redis
+
+  # 题目服务
+  zwoj-backend-question-service:
+    container_name: zwoj-backend-question-service
+    build:
+      context: ./zwoj-backend-question-service
+      dockerfile: Dockerfile
+    ports:
+      - "8103:8103"
+    environment:
+      - TZ=Asia/Shanghai
+      - SPRING_CLOUD_NACOS_DISCOVERY_SERVER_ADDR=zwoj-nacos:8848
+      - SPRING_CLOUD_NACOS_CONFIG_SERVER_ADDR=zwoj-nacos:8848
+      - SPRING_REDIS_HOST=zwoj-redis
+      - SPRING_REDIS_PASSWORD=root
+      # 👇 帮你把这里的 placeholder 也改成了 123456，方便你直接跑
+      - SPRING_DATASOURCE_PASSWORD=123456
+      - SPRING_DATASOURCE_URL=jdbc:mysql://host.docker.internal:3306/zwoj?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai
+    networks:
+      - mynetwork
+    depends_on:
+      - zwoj-backend-user-service
+      - zwoj-nacos
+      - zwoj-redis
+      - zwoj-rabbitmq
+
+  # 判题服务
+  zwoj-backend-judge-service:
+    container_name: zwoj-backend-judge-service
+    build:
+      context: ./zwoj-backend-judge-service
+      dockerfile: Dockerfile
+    ports:
+      - "8104:8104"
+    environment:
+      - TZ=Asia/Shanghai
+      - SPRING_CLOUD_NACOS_DISCOVERY_SERVER_ADDR=zwoj-nacos:8848
+      - SPRING_CLOUD_NACOS_CONFIG_SERVER_ADDR=zwoj-nacos:8848
+      - SPRING_REDIS_HOST=zwoj-redis
+      - SPRING_REDIS_PASSWORD=root
+      - SPRING_RABBITMQ_HOST=zwoj-rabbitmq
+    networks:
+      - mynetwork
+    depends_on:
+      - zwoj-backend-user-service
+      - zwoj-backend-question-service
+      - zwoj-nacos
+      - zwoj-redis
+      - zwoj-rabbitmq
+
+networks:
+  mynetwork:
+    driver: bridge

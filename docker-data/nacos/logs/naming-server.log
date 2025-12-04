@@ -1,0 +1,226 @@
+2025-12-04 18:03:55,846 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.CmdbSelectorContextBuilder) contextType(CMDB) successfully.
+
+2025-12-04 18:03:55,846 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.NoneSelectorContextBuilder) contextType(NONE) successfully.
+
+2025-12-04 18:03:55,847 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.LabelSelector) type(label) contextType(CMDB) successfully.
+
+2025-12-04 18:03:55,847 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.NoneSelector) type(none) contextType(NONE) successfully.
+
+2025-12-04 18:03:57,061 INFO Load instance extension handler []
+
+2025-12-04 19:06:20,116 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.CmdbSelectorContextBuilder) contextType(CMDB) successfully.
+
+2025-12-04 19:06:20,117 INFO [SelectorManager] Load SelectorContextBuilder(class com.alibaba.nacos.naming.selector.context.NoneSelectorContextBuilder) contextType(NONE) successfully.
+
+2025-12-04 19:06:20,121 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.LabelSelector) type(label) contextType(CMDB) successfully.
+
+2025-12-04 19:06:20,121 INFO [SelectorManager] Load Selector(class com.alibaba.nacos.naming.selector.NoneSelector) type(none) contextType(NONE) successfully.
+
+2025-12-04 19:06:28,311 INFO Load instance extension handler []
+
+2025-12-04 19:09:23,336 INFO Client connection 1764846561596_172.18.0.1_55296 connect
+
+2025-12-04 19:09:23,579 INFO Client connection 1764846561596_172.18.0.1_55296 disconnect, remove instances and subscribers
+
+2025-12-04 19:09:23,644 INFO Client connection 1764846563006_172.18.0.1_55302 connect
+
+2025-12-04 19:09:23,976 INFO Client connection 1764846563006_172.18.0.1_55302 disconnect, remove instances and subscribers
+
+2025-12-04 19:15:32,618 INFO Client connection 1764846932563_172.18.0.1_63706 connect
+
+2025-12-04 19:15:32,804 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-gateway', ephemeral=true, revision=0}, 1764846932563_172.18.0.1_63706
+
+2025-12-04 19:16:20,719 INFO Client connection 1764846980681_172.18.0.1_60240 connect
+
+2025-12-04 19:16:20,835 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-judge-service', ephemeral=true, revision=0}, 1764846980681_172.18.0.1_60240
+
+2025-12-04 19:16:28,376 INFO Client connection 1764846988346_172.18.0.1_64248 connect
+
+2025-12-04 19:16:28,492 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-question-service', ephemeral=true, revision=0}, 1764846988346_172.18.0.1_64248
+
+2025-12-04 19:16:36,735 INFO Client connection 1764846996695_172.18.0.1_58416 connect
+
+2025-12-04 19:16:36,848 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-user-service', ephemeral=true, revision=0}, 1764846996695_172.18.0.1_58416
+
+2025-12-04 19:17:32,629 INFO Client connection 1764846996695_172.18.0.1_58416 disconnect, remove instances and subscribers
+
+2025-12-04 19:17:32,912 INFO Client connection 1764847051743_172.18.0.1_58798 connect
+
+2025-12-04 19:17:33,143 INFO Client connection 1764847051640_172.18.0.1_58792 connect
+
+2025-12-04 19:18:11,254 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-user-service', ephemeral=true, revision=2}, 1764847051640_172.18.0.1_58792
+
+2025-12-04 19:18:22,430 INFO Client connection 1764846988346_172.18.0.1_64248 disconnect, remove instances and subscribers
+
+2025-12-04 19:18:23,883 INFO Client connection 1764847051743_172.18.0.1_58798 disconnect, remove instances and subscribers
+
+2025-12-04 19:18:24,185 INFO Client connection 1764846932563_172.18.0.1_63706 disconnect, remove instances and subscribers
+
+2025-12-04 19:18:24,279 INFO Client connection 1764847103119_172.18.0.1_59026 connect
+
+2025-12-04 19:18:24,818 INFO Client connection 1764847102617_172.18.0.1_59018 connect
+
+2025-12-04 19:18:24,993 INFO Client connection 1764846980681_172.18.0.1_60240 disconnect, remove instances and subscribers
+
+2025-12-04 19:18:25,002 INFO Client connection 1764847103725_172.18.0.1_59038 connect
+
+2025-12-04 19:18:25,833 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-question-service', ephemeral=true, revision=2}, 1764847103119_172.18.0.1_59026
+
+2025-12-04 19:18:26,836 INFO Client connection 1764847105740_172.18.0.1_59052 connect
+
+2025-12-04 19:18:26,981 INFO Client connection 1764847102617_172.18.0.1_59018 disconnect, remove instances and subscribers
+
+2025-12-04 19:18:27,181 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-judge-service', ephemeral=true, revision=2}, 1764847103725_172.18.0.1_59038
+
+2025-12-04 19:18:27,610 INFO Client connection 1764847051640_172.18.0.1_58792 disconnect, remove instances and subscribers
+
+2025-12-04 19:18:27,643 INFO Client connection 1764847106176_172.18.0.1_59062 connect
+
+2025-12-04 19:18:28,120 INFO Client connection 1764847107847_172.18.0.1_59074 connect
+
+2025-12-04 19:18:28,272 INFO Client connection 1764847106176_172.18.0.1_59062 disconnect, remove instances and subscribers
+
+2025-12-04 19:18:28,390 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-gateway', ephemeral=true, revision=2}, 1764847105740_172.18.0.1_59052
+
+2025-12-04 19:18:29,688 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-user-service', ephemeral=true, revision=4}, 1764847107847_172.18.0.1_59074
+
+2025-12-04 19:34:52,799 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-judge-service', ephemeral=true, revision=3}, 1764847103725_172.18.0.1_59038
+
+2025-12-04 19:34:52,825 INFO Client connection 1764847103725_172.18.0.1_59038 disconnect, remove instances and subscribers
+
+2025-12-04 19:34:56,432 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-question-service', ephemeral=true, revision=3}, 1764847103119_172.18.0.1_59026
+
+2025-12-04 19:34:56,442 INFO Client connection 1764847103119_172.18.0.1_59026 disconnect, remove instances and subscribers
+
+2025-12-04 19:34:56,864 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-user-service', ephemeral=true, revision=5}, 1764847107847_172.18.0.1_59074
+
+2025-12-04 19:34:56,877 INFO Client connection 1764847107847_172.18.0.1_59074 disconnect, remove instances and subscribers
+
+2025-12-04 19:34:56,885 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-gateway', ephemeral=true, revision=3}, 1764847105740_172.18.0.1_59052
+
+2025-12-04 19:34:57,375 INFO Client connection 1764847105740_172.18.0.1_59052 disconnect, remove instances and subscribers
+
+2025-12-04 19:34:57,794 INFO Client connection 1764848097771_172.18.0.1_58274 connect
+
+2025-12-04 19:34:57,900 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-gateway', ephemeral=true, revision=4}, 1764848097771_172.18.0.1_58274
+
+2025-12-04 19:35:13,250 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-gateway', ephemeral=true, revision=5}, 1764848097771_172.18.0.1_58274
+
+2025-12-04 19:35:13,262 INFO Client connection 1764848097771_172.18.0.1_58274 disconnect, remove instances and subscribers
+
+2025-12-04 19:36:14,491 WARN namespace : public, [DEFAULT_GROUP@@zwoj-backend-user-service] services are automatically cleaned
+
+2025-12-04 19:36:14,497 WARN namespace : public, [DEFAULT_GROUP@@zwoj-backend-judge-service] services are automatically cleaned
+
+2025-12-04 19:36:14,497 WARN namespace : public, [DEFAULT_GROUP@@zwoj-backend-question-service] services are automatically cleaned
+
+2025-12-04 19:36:14,498 WARN namespace : public, [DEFAULT_GROUP@@zwoj-backend-gateway] services are automatically cleaned
+
+2025-12-04 19:36:18,689 INFO Client connection 1764848178663_172.18.0.1_61720 connect
+
+2025-12-04 19:36:18,796 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-question-service', ephemeral=true, revision=0}, 1764848178663_172.18.0.1_61720
+
+2025-12-04 19:36:19,945 INFO Client connection 1764848179930_172.18.0.1_61726 connect
+
+2025-12-04 19:36:20,062 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-user-service', ephemeral=true, revision=0}, 1764848179930_172.18.0.1_61726
+
+2025-12-04 19:36:21,017 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-question-service', ephemeral=true, revision=1}, 1764848178663_172.18.0.1_61720
+
+2025-12-04 19:36:21,337 INFO Client connection 1764848178663_172.18.0.1_61720 disconnect, remove instances and subscribers
+
+2025-12-04 19:36:22,252 INFO Client connection 1764848182246_172.18.0.1_55718 connect
+
+2025-12-04 19:36:22,358 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-question-service', ephemeral=true, revision=2}, 1764848182246_172.18.0.1_55718
+
+2025-12-04 19:36:24,192 INFO Client connection 1764848184156_172.18.0.1_55734 connect
+
+2025-12-04 19:36:24,308 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-gateway', ephemeral=true, revision=0}, 1764848184156_172.18.0.1_55734
+
+2025-12-04 19:36:28,694 INFO Client connection 1764848188674_172.18.0.1_55746 connect
+
+2025-12-04 19:36:28,810 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-judge-service', ephemeral=true, revision=0}, 1764848188674_172.18.0.1_55746
+
+2025-12-04 19:36:31,750 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-question-service', ephemeral=true, revision=3}, 1764848182246_172.18.0.1_55718
+
+2025-12-04 19:36:32,069 INFO Client connection 1764848182246_172.18.0.1_55718 disconnect, remove instances and subscribers
+
+2025-12-04 19:36:35,757 INFO Client connection 1764848195730_172.18.0.1_60300 connect
+
+2025-12-04 19:36:35,875 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-question-service', ephemeral=true, revision=4}, 1764848195730_172.18.0.1_60300
+
+2025-12-04 19:36:38,455 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-user-service', ephemeral=true, revision=1}, 1764848179930_172.18.0.1_61726
+
+2025-12-04 19:36:38,474 INFO Client connection 1764848179930_172.18.0.1_61726 disconnect, remove instances and subscribers
+
+2025-12-04 19:36:42,698 INFO Client connection 1764848202665_172.18.0.1_61824 connect
+
+2025-12-04 19:36:42,806 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-user-service', ephemeral=true, revision=2}, 1764848202665_172.18.0.1_61824
+
+2025-12-04 19:40:31,530 INFO Client connection 1764848188674_172.18.0.1_55746 disconnect, remove instances and subscribers
+
+2025-12-04 19:40:34,811 INFO Client connection 1764848434776_172.18.0.1_56096 connect
+
+2025-12-04 19:40:34,919 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-judge-service', ephemeral=true, revision=2}, 1764848434776_172.18.0.1_56096
+
+2025-12-04 19:42:23,905 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-question-service', ephemeral=true, revision=5}, 1764848195730_172.18.0.1_60300
+
+2025-12-04 19:42:23,905 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-user-service', ephemeral=true, revision=3}, 1764848202665_172.18.0.1_61824
+
+2025-12-04 19:42:23,926 INFO Client connection 1764848195730_172.18.0.1_60300 disconnect, remove instances and subscribers
+
+2025-12-04 19:42:23,932 INFO Client connection 1764848202665_172.18.0.1_61824 disconnect, remove instances and subscribers
+
+2025-12-04 19:42:24,492 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-judge-service', ephemeral=true, revision=3}, 1764848434776_172.18.0.1_56096
+
+2025-12-04 19:42:24,506 INFO Client connection 1764848434776_172.18.0.1_56096 disconnect, remove instances and subscribers
+
+2025-12-04 19:42:25,953 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-gateway', ephemeral=true, revision=1}, 1764848184156_172.18.0.1_55734
+
+2025-12-04 19:42:25,966 INFO Client connection 1764848184156_172.18.0.1_55734 disconnect, remove instances and subscribers
+
+2025-12-04 19:42:53,470 INFO Client connection 1764848573126_172.18.0.5_42120 connect
+
+2025-12-04 19:42:53,615 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-gateway', ephemeral=true, revision=2}, 1764848573126_172.18.0.5_42120
+
+2025-12-04 19:42:56,726 INFO Client connection 1764848576667_172.18.0.1_56958 connect
+
+2025-12-04 19:42:56,783 INFO Client connection 1764848576669_172.18.0.6_53970 connect
+
+2025-12-04 19:42:56,845 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-judge-service', ephemeral=true, revision=4}, 1764848576667_172.18.0.1_56958
+
+2025-12-04 19:42:56,932 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-user-service', ephemeral=true, revision=4}, 1764848576669_172.18.0.6_53970
+
+2025-12-04 19:42:57,696 INFO Client connection 1764848577494_172.18.0.7_52038 connect
+
+2025-12-04 19:42:57,807 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-question-service', ephemeral=true, revision=6}, 1764848577494_172.18.0.7_52038
+
+2025-12-04 19:43:25,208 INFO Client connection 1764848605166_172.18.0.1_64350 connect
+
+2025-12-04 19:43:25,324 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-gateway', ephemeral=true, revision=3}, 1764848605166_172.18.0.1_64350
+
+2025-12-04 19:43:53,140 INFO Client connection 1764848633112_172.18.0.1_60884 connect
+
+2025-12-04 19:43:53,262 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-question-service', ephemeral=true, revision=7}, 1764848633112_172.18.0.1_60884
+
+2025-12-04 19:44:04,734 INFO Client connection 1764848644700_172.18.0.1_57738 connect
+
+2025-12-04 19:44:04,853 INFO Client change for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-user-service', ephemeral=true, revision=5}, 1764848644700_172.18.0.1_57738
+
+2025-12-04 21:14:48,975 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-user-service', ephemeral=true, revision=6}, 1764848644700_172.18.0.1_57738
+
+2025-12-04 21:14:48,975 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-question-service', ephemeral=true, revision=8}, 1764848633112_172.18.0.1_60884
+
+2025-12-04 21:14:49,020 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-gateway', ephemeral=true, revision=4}, 1764848605166_172.18.0.1_64350
+
+2025-12-04 21:14:49,115 INFO Client connection 1764848633112_172.18.0.1_60884 disconnect, remove instances and subscribers
+
+2025-12-04 21:14:49,124 INFO Client connection 1764848605166_172.18.0.1_64350 disconnect, remove instances and subscribers
+
+2025-12-04 21:14:49,125 INFO Client connection 1764848644700_172.18.0.1_57738 disconnect, remove instances and subscribers
+
+2025-12-04 21:14:49,820 INFO Client remove for service Service{namespace='public', group='DEFAULT_GROUP', name='zwoj-backend-judge-service', ephemeral=true, revision=5}, 1764848576667_172.18.0.1_56958
+
+2025-12-04 21:14:49,863 INFO Client connection 1764848576667_172.18.0.1_56958 disconnect, remove instances and subscribers
+
+2025-12-04 21:16:15,131 WARN namespace : public, [DEFAULT_GROUP@@zwoj-backend-judge-service] services are automatically cleaned
+

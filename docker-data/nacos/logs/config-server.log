@@ -1,0 +1,126 @@
+2025-12-04 18:03:32,200 INFO notifyConnectTimeout:100
+
+2025-12-04 18:03:32,236 INFO notifySocketTimeout:200
+
+2025-12-04 18:03:32,238 INFO isHealthCheck:true
+
+2025-12-04 18:03:32,241 INFO maxHealthCheckFailCount:12
+
+2025-12-04 18:03:32,243 INFO maxContent:10485760
+
+2025-12-04 18:03:52,039 INFO use local db service for init
+
+2025-12-04 18:03:53,186 WARN Lexical error at line 4, column 66.  Encountered: <EOF> after : "".
+
+2025-12-04 18:03:53,190 WARN Syntax error: Encountered "*" at line 1, column 1.
+
+2025-12-04 18:03:53,902 WARN Lexical error at line 4, column 13.  Encountered: "`" (96), after : "".
+
+2025-12-04 18:03:53,905 WARN Lexical error at line 1, column 13.  Encountered: "`" (96), after : "".
+
+2025-12-04 18:03:53,905 WARN Lexical error at line 1, column 13.  Encountered: "`" (96), after : "".
+
+2025-12-04 18:03:53,906 WARN Lexical error at line 1, column 13.  Encountered: "`" (96), after : "".
+
+2025-12-04 18:03:53,906 INFO use StandaloneDatabaseOperateImpl
+
+2025-12-04 18:03:54,214 WARN DumpService start
+
+2025-12-04 18:03:54,216 INFO start clear all config-info.
+
+2025-12-04 18:03:54,217 WARN clear all config-info failed.
+
+2025-12-04 18:03:54,218 WARN clear all config-info-tenant failed.
+
+2025-12-04 18:03:54,274 INFO start clear all config-info-beta.
+
+2025-12-04 18:03:54,275 WARN clear all config-info-beta failed.
+
+2025-12-04 18:03:54,275 WARN clear all config-info-beta-tenant failed.
+
+2025-12-04 18:03:54,303 INFO start clear all config-info-tag.
+
+2025-12-04 18:03:54,304 WARN clear all config-info-tag failed.
+
+2025-12-04 18:03:54,304 WARN clear all config-info-tag-tenant failed.
+
+2025-12-04 19:05:56,029 INFO notifyConnectTimeout:100
+
+2025-12-04 19:05:56,035 INFO notifySocketTimeout:200
+
+2025-12-04 19:05:56,036 INFO isHealthCheck:true
+
+2025-12-04 19:05:56,036 INFO maxHealthCheckFailCount:12
+
+2025-12-04 19:05:56,036 INFO maxContent:10485760
+
+2025-12-04 19:06:07,493 INFO use local db service for init
+
+2025-12-04 19:06:10,690 WARN Lexical error at line 4, column 66.  Encountered: <EOF> after : "".
+
+2025-12-04 19:06:10,721 WARN Syntax error: Encountered "*" at line 1, column 1.
+
+2025-12-04 19:06:10,979 WARN Table/View 'CONFIG_INFO' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:11,304 WARN Table/View 'HIS_CONFIG_INFO' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:11,395 WARN Table/View 'CONFIG_INFO_BETA' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:11,463 WARN Table/View 'CONFIG_INFO_TAG' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:11,556 WARN Table/View 'CONFIG_INFO_AGGR' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:11,616 WARN Table/View 'APP_LIST' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:11,648 WARN Table/View 'APP_CONFIGDATA_RELATION_SUBS' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:11,683 WARN Table/View 'APP_CONFIGDATA_RELATION_PUBS' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:11,710 WARN Table/View 'CONFIG_TAGS_RELATION' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:11,789 WARN Table/View 'GROUP_CAPACITY' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:11,933 WARN Table/View 'TENANT_CAPACITY' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:11,977 WARN Table/View 'TENANT_INFO' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:12,046 WARN Table/View 'USERS' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:12,132 WARN Table/View 'ROLES' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:12,172 WARN Table/View 'PERMISSIONS' already exists in Schema 'NACOS'.
+
+2025-12-04 19:06:12,500 WARN The statement was aborted because it would have caused a duplicate key value in a unique or primary key constraint or unique index identified by 'SQL251204180353770' defined on 'USERS'.
+
+2025-12-04 19:06:12,595 WARN The statement was aborted because it would have caused a duplicate key value in a unique or primary key constraint or unique index identified by 'UK_USERNAME_ROLE' defined on 'ROLES'.
+
+2025-12-04 19:06:12,605 WARN Lexical error at line 4, column 13.  Encountered: "`" (96), after : "".
+
+2025-12-04 19:06:12,609 WARN Lexical error at line 1, column 13.  Encountered: "`" (96), after : "".
+
+2025-12-04 19:06:12,612 WARN Lexical error at line 1, column 13.  Encountered: "`" (96), after : "".
+
+2025-12-04 19:06:12,613 WARN Lexical error at line 1, column 13.  Encountered: "`" (96), after : "".
+
+2025-12-04 19:06:12,614 INFO use StandaloneDatabaseOperateImpl
+
+2025-12-04 19:06:13,303 WARN DumpService start
+
+2025-12-04 19:06:13,329 INFO start clear all config-info.
+
+2025-12-04 19:06:13,349 WARN clear all config-info failed.
+
+2025-12-04 19:06:13,374 WARN clear all config-info-tenant failed.
+
+2025-12-04 19:06:13,764 INFO start clear all config-info-beta.
+
+2025-12-04 19:06:13,765 WARN clear all config-info-beta failed.
+
+2025-12-04 19:06:13,769 WARN clear all config-info-beta-tenant failed.
+
+2025-12-04 19:06:13,860 INFO start clear all config-info-tag.
+
+2025-12-04 19:06:13,861 WARN clear all config-info-tag failed.
+
+2025-12-04 19:06:13,861 WARN clear all config-info-tag-tenant failed.
+
