@@ -7204,3 +7204,31 @@
 
 2025-12-04 21:23:26,888 INFO toClientNotifyTaskSize = 0
 
+2025-12-04 21:23:34,175 INFO [long-pulling] client count 0
+
+2025-12-04 21:23:34,183 INFO groupCount = 0, subscriberClientCount = 0, subscriberCount = 0
+
+2025-12-04 21:23:36,890 INFO toNotifyTaskSize = 0
+
+2025-12-04 21:23:36,891 INFO toClientNotifyTaskSize = 0
+
+2025-12-04 21:23:44,181 INFO [long-pulling] client count 0
+
+2025-12-04 21:23:44,184 INFO groupCount = 0, subscriberClientCount = 0, subscriberCount = 0
+
+2025-12-04 21:23:46,892 INFO toNotifyTaskSize = 0
+
+2025-12-04 21:23:46,893 INFO toClientNotifyTaskSize = 0
+
+2025-12-04 21:23:54,181 INFO [long-pulling] client count 0
+
+2025-12-04 21:23:54,185 INFO groupCount = 0, subscriberClientCount = 0, subscriberCount = 0
+
+2025-12-04 21:23:56,890 INFO toNotifyTaskSize = 0
+
+2025-12-04 21:23:56,891 INFO toClientNotifyTaskSize = 0
+
+2025-12-04 21:24:04,183 INFO [long-pulling] client count 0
+
+2025-12-04 21:24:04,191 INFO groupCount = 0, subscriberClientCount = 0, subscriberCount = 0
+
