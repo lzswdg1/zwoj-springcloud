@@ -46629,3 +46629,307 @@ HealthCheck|point|SECONDS|2025-12-04 21:24:00|3|0|
 
 2025-12-04 21:24:05,189 INFO Connection check task end
 
+2025-12-04 21:24:06,052 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:06,437 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:24:05|3|0|
+
+
+2025-12-04 21:24:08,189 INFO Connection check task start
+
+2025-12-04 21:24:08,190 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:08,190 INFO Connection check task end
+
+2025-12-04 21:24:09,057 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:11,192 INFO Connection check task start
+
+2025-12-04 21:24:11,193 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:11,193 INFO Connection check task end
+
+2025-12-04 21:24:11,857 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:24:10|3|0|
+
+
+2025-12-04 21:24:12,060 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:14,195 INFO Connection check task start
+
+2025-12-04 21:24:14,196 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:14,196 INFO Connection check task end
+
+2025-12-04 21:24:15,064 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:16,372 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:24:15|3|0|
+
+
+2025-12-04 21:24:17,198 INFO Connection check task start
+
+2025-12-04 21:24:17,199 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:17,200 INFO Connection check task end
+
+2025-12-04 21:24:18,066 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:20,201 INFO Connection check task start
+
+2025-12-04 21:24:20,202 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:20,202 INFO Connection check task end
+
+2025-12-04 21:24:21,066 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:21,795 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:24:20|3|0|
+
+
+2025-12-04 21:24:23,203 INFO Connection check task start
+
+2025-12-04 21:24:23,204 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:23,209 INFO Connection check task end
+
+2025-12-04 21:24:24,069 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:26,212 INFO Connection check task start
+
+2025-12-04 21:24:26,213 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:26,214 INFO Connection check task end
+
+2025-12-04 21:24:26,323 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:24:25|3|0|
+
+
+2025-12-04 21:24:27,076 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:29,218 INFO Connection check task start
+
+2025-12-04 21:24:29,218 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:29,218 INFO Connection check task end
+
+2025-12-04 21:24:30,084 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:31,743 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:24:30|3|0|
+
+
+2025-12-04 21:24:32,224 INFO Connection check task start
+
+2025-12-04 21:24:32,224 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:32,225 INFO Connection check task end
+
+2025-12-04 21:24:33,088 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:35,226 INFO Connection check task start
+
+2025-12-04 21:24:35,227 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:35,228 INFO Connection check task end
+
+2025-12-04 21:24:36,092 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:36,263 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:24:35|3|0|
+
+
+2025-12-04 21:24:38,229 INFO Connection check task start
+
+2025-12-04 21:24:38,229 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:38,230 INFO Connection check task end
+
+2025-12-04 21:24:39,095 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:41,234 INFO Connection check task start
+
+2025-12-04 21:24:41,234 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:41,235 INFO Connection check task end
+
+2025-12-04 21:24:41,679 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:24:40|3|0|
+
+
+2025-12-04 21:24:42,097 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:44,237 INFO Connection check task start
+
+2025-12-04 21:24:44,237 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:44,238 INFO Connection check task end
+
+2025-12-04 21:24:45,100 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:46,200 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:24:45|3|0|
+
+
+2025-12-04 21:24:47,240 INFO Connection check task start
+
+2025-12-04 21:24:47,243 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:47,243 INFO Connection check task end
+
+2025-12-04 21:24:48,103 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:50,247 INFO Connection check task start
+
+2025-12-04 21:24:50,248 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:50,248 INFO Connection check task end
+
+2025-12-04 21:24:51,109 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:51,616 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:24:50|3|0|
+
+
+2025-12-04 21:24:53,251 INFO Connection check task start
+
+2025-12-04 21:24:53,252 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:53,252 INFO Connection check task end
+
+2025-12-04 21:24:54,113 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:56,130 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:24:55|3|0|
+
+
+2025-12-04 21:24:56,257 INFO Connection check task start
+
+2025-12-04 21:24:56,257 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:56,258 INFO Connection check task end
+
+2025-12-04 21:24:57,116 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:24:59,260 INFO Connection check task start
+
+2025-12-04 21:24:59,261 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:24:59,262 INFO Connection check task end
+
+2025-12-04 21:25:00,119 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:25:01,540 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:25:00|3|0|
+
+
+2025-12-04 21:25:02,263 INFO Connection check task start
+
+2025-12-04 21:25:02,264 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:25:02,265 INFO Connection check task end
+
+2025-12-04 21:25:03,126 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:25:05,267 INFO Connection check task start
+
+2025-12-04 21:25:05,268 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:25:05,269 INFO Connection check task end
+
+2025-12-04 21:25:06,050 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:25:05|3|0|
+
+
+2025-12-04 21:25:06,129 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:25:08,271 INFO Connection check task start
+
+2025-12-04 21:25:08,273 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:25:08,273 INFO Connection check task end
+
+2025-12-04 21:25:09,132 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:25:11,274 INFO Connection check task start
+
+2025-12-04 21:25:11,274 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:25:11,275 INFO Connection check task end
+
+2025-12-04 21:25:11,465 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:25:10|3|0|
+
+
+2025-12-04 21:25:12,135 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:25:14,277 INFO Connection check task start
+
+2025-12-04 21:25:14,279 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:25:14,279 INFO Connection check task end
+
+2025-12-04 21:25:15,141 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:25:16,873 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:25:15|3|0|
+
+
+2025-12-04 21:25:17,280 INFO Connection check task start
+
+2025-12-04 21:25:17,281 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:25:17,281 INFO Connection check task end
+
+2025-12-04 21:25:18,144 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:25:20,283 INFO Connection check task start
+
+2025-12-04 21:25:20,284 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:25:20,284 INFO Connection check task end
+
+2025-12-04 21:25:21,146 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:25:21,404 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:25:20|3|0|
+
+
+2025-12-04 21:25:23,286 INFO Connection check task start
+
+2025-12-04 21:25:23,287 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:25:23,287 INFO Connection check task end
+
+2025-12-04 21:25:24,150 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:25:26,289 INFO Connection check task start
+
+2025-12-04 21:25:26,291 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:25:26,291 INFO Connection check task end
+
+2025-12-04 21:25:26,824 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:25:25|3|0|
+
+
+2025-12-04 21:25:27,154 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:25:29,293 INFO Connection check task start
+
+2025-12-04 21:25:29,294 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:25:29,294 INFO Connection check task end
+
+2025-12-04 21:25:30,156 INFO ConnectionMetrics, totalCount = 3, detail = {long_connection=3, long_polling=0}
+
+2025-12-04 21:25:31,334 INFO Tps reporting...
+HealthCheck|point|SECONDS|2025-12-04 21:25:30|3|0|
+
+
+2025-12-04 21:25:32,295 INFO Connection check task start
+
+2025-12-04 21:25:32,296 INFO Long connection metrics detail ,Total count =3, sdkCount=3,clusterCount=0
+
+2025-12-04 21:25:32,297 INFO Connection check task end
+
