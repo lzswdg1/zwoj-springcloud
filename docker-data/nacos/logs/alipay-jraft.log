@@ -17378,3 +17378,607 @@ io.grpc.StatusRuntimeException: CANCELLED: call already cancelled
 
 2025-12-04 21:18:49,268 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
 
+2025-12-04 21:18:51,313 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:18:51,313 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:18:52,302 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:18:52,303 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:18:55,254 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:18:55,254 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:18:56,553 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:18:56,554 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:18:57,536 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:18:57,537 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:00,781 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:00,782 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:02,195 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:02,195 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:02,712 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:02,713 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:06,782 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:06,783 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:07,417 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:07,418 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:08,613 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:08,621 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:12,668 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:12,670 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:13,084 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:13,085 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:13,907 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:13,908 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:17,953 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:17,953 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:18,304 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:18,304 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:19,879 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:19,880 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:23,707 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:23,708 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:23,957 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:23,957 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:25,830 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:25,831 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:29,429 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:29,430 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:29,631 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:29,631 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:31,499 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:31,502 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:35,286 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:35,288 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:35,358 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:35,358 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:36,561 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:36,561 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:40,882 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:40,883 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:41,099 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:41,100 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:42,229 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:42,231 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:46,290 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:46,290 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:46,532 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:46,533 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:48,170 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:48,171 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:51,359 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:51,359 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:52,285 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:52,287 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:53,713 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:53,714 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:56,647 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:56,648 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:57,471 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:57,472 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:19:59,194 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:19:59,196 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:02,142 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:02,143 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:03,335 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:03,335 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:05,097 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:05,098 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:07,961 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:07,961 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:09,225 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:09,225 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:10,802 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:10,803 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:13,394 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:13,395 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:14,653 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:14,654 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:16,106 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:16,107 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:18,981 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:18,982 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:19,924 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:19,925 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:21,333 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:21,334 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:24,485 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:24,487 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:25,452 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:25,452 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:27,256 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:27,256 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:30,329 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:30,330 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:30,882 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:30,882 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:32,889 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:32,890 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:35,788 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:35,789 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:36,616 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:36,616 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:38,483 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:38,484 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:40,844 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:40,845 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:42,531 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:42,532 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:44,372 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:44,373 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:46,495 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:46,496 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:48,320 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:48,320 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:49,800 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:49,801 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:51,655 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:51,656 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:53,435 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:53,436 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:55,616 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:55,616 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:57,109 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:57,110 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:20:59,267 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:20:59,268 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:01,447 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:01,448 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:02,721 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:02,723 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:04,850 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:04,851 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:07,216 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:07,217 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:08,328 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:08,329 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:10,409 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:10,409 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:13,164 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:13,167 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:13,538 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:13,538 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:15,732 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:15,733 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:18,425 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:18,425 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:18,900 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:18,900 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:21,691 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:21,692 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:23,741 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:23,742 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:24,266 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:24,267 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:27,506 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:27,507 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:29,271 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:29,273 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:29,396 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:29,397 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:33,108 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:33,111 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:35,128 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:35,129 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:35,244 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:35,244 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:38,281 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:38,281 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:40,593 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:40,595 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:41,248 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:41,248 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:44,165 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:44,167 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:46,048 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:46,049 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:46,709 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:46,710 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:49,383 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:49,383 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:51,497 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:51,498 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:51,987 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:51,988 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:54,604 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:54,605 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:56,909 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:56,912 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:57,790 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:57,791 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:21:59,730 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:21:59,731 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:02,516 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:02,517 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:03,320 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:03,321 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:05,491 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:05,492 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:07,939 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:07,940 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:08,681 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:08,681 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:11,071 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:11,072 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:13,808 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:13,808 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:13,862 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:13,862 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:16,102 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:16,104 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:19,343 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:19,343 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:19,715 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:19,715 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:21,907 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:21,908 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:25,052 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:25,054 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:25,514 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:25,514 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:26,967 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:26,968 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:30,856 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:30,857 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:31,246 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:31,248 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:32,874 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:32,875 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:36,324 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:36,325 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:36,784 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:36,785 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:38,316 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:38,318 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:41,990 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:41,991 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:42,198 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:42,198 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:43,911 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:43,912 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:47,263 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:47,264 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:47,744 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:47,745 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:49,282 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:49,283 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:53,065 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:53,066 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:53,094 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:53,094 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:54,828 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:54,828 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:58,256 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:58,256 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:22:59,057 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:22:59,057 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:00,187 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:00,187 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:03,847 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:03,848 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:04,235 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:04,235 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:05,286 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:05,286 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:09,395 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:09,396 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:09,737 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:09,737 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:10,296 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:10,296 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:15,187 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:15,188 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:15,248 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:15,249 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:15,685 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:15,686 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:20,296 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:20,297 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:20,525 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:20,525 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:21,181 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:21,182 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:25,487 INFO Node <naming_persistent_service_v2/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:25,490 WARN Node <naming_persistent_service_v2/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:25,551 INFO Node <naming_instance_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:25,552 WARN Node <naming_instance_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
+2025-12-04 21:23:27,143 INFO Node <naming_service_metadata/172.18.0.3:7848> term 1 start preVote.
+
+2025-12-04 21:23:27,144 WARN Node <naming_service_metadata/172.18.0.3:7848> can't do preVote as it is not in conf <ConfigurationEntry [id=LogId [index=1, term=1], conf=172.18.0.4:7848, oldConf=]>.
+
