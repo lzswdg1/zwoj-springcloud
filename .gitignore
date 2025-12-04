@@ -5,6 +5,13 @@ target/
 !**/src/test/**/target/
 
 ### STS ###
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
 .apt_generated
 .classpath
 .factorypath
@@ -31,3 +38,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Logs - 忽略日志 ###
+logs/
+log/
+*.log
+*.log.*
+npm-debug.log
+yarn-error.log

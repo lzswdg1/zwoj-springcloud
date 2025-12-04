@@ -31,3 +31,30 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Logs - 忽略日志 ###
+logs/
+log/
+*.log
+*.log.*
+npm-debug.log
+yarn-error.log
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
